@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 
 const SOCIALS = [
   { label: "GITHUB", href: "https://github.com/azkzka", style: { top: "22%", left: "55%", transform: "rotate(-3deg)" } },
-  { label: "LINKEDIN", href: "https://www.linkedin.com/in/azka-fahsya//", style: { top: "75%", left: "5%", transform: "rotate(4deg)" } },
+  { label: "LINKEDIN", href: "https://www.linkedin.com/in/azka-fahsya/", style: { top: "75%", left: "5%", transform: "rotate(4deg)" } },
   { label: "INSTAGRAM", href: "https://www.instagram.com/azkzka_/", style: { top: "12%", left: "32%", transform: "rotate(5deg)" } },
   { label: "WHATSAPP", href: "https://wa.me/6285133338191/", style: { top: "38%", left: "15%", transform: "rotate(-2deg)" } },
   { label: "YOUTUBE", href: "https://www.youtube.com/@azkafahsya", style: { top: "58%", left: "75%", transform: "rotate(3deg)" } },
@@ -56,7 +56,7 @@ export default function ContactPage() {
       </div>
 
       {/* Info bar */}
-      <motion.div 
+      <motion.div
         className={styles.infoBar}
         initial="hidden"
         animate="visible"
