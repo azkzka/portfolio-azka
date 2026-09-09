@@ -9,7 +9,7 @@ const EDUCATION = [
     year: "Sep 2022 - Present",
     title: "UNIVERSITY OF KRISNADWIPAYANA",
     subtitle: "Informatics Engineering",
-    desc: "Current GPA : 3.82 / 4.00",
+    desc: "Current GPA : 3.83 / 4.00",
   },
 ];
 
