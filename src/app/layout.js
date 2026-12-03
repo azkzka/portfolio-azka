@@ -28,11 +28,11 @@ export const metadata = {
   title: "Portofolio Azka Fahsya",
   description:
     "Portofolio of Azka Fahsya — Fullstack Developer yang membangun web experiences berkualitas tinggi. Creative code, web design, dan UI/UX innovation.",
-  keywords: ["fullstack developer", "web developer", "portofolio", "Azka Fahsya", "UI/UX", "creative code"],
+  keywords: ["AI fullstack developer", "web developer", "portofolio", "Azka Fahsya", "UI/UX"],
   authors: [{ name: "Azka Fahsya" }],
   openGraph: {
     title: "Azka Fahsya — Fullstack Developer",
-    description: "Portofolio of Azka Fahsya — Fullstack Developer yang membangun web experiences berkualitas tinggi.",
+    description: "Portofolio of Azka Fahsya — AI Fullstack Developer yang membangun web experiences berkualitas tinggi.",
     url: "https://azkafahsya.my.id",
     siteName: "Azka Fahsya Portfolio",
     locale: "id_ID",
